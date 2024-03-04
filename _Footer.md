@@ -1,2 +1,1 @@
-Footer
-is this for all pages?
+Footer renders for all pages
